@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+{% load static %}
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="{% static 'css/bootstrap.css' %}">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css"
+          integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A=="
+          crossorigin="anonymous"
+          referrerpolicy="no-referrer" />
+
+    <script src="{% static 'js/bootstrap.bundle.js' %}"></script>
+
+    <title>About - Online Shopping System</title>
+
+    <style>
+
+        body{
+            background:#f5f5f5;
+        }
+
+        .about-card{
+            background:white;
+            border-radius:15px;
+            padding:50px;
+            box-shadow:0px 5px 25px rgba(0,0,0,0.1);
+        }
+
+        .tech-card{
+            border-radius:12px;
+            transition:0.3s;
+        }
+
+        .tech-card:hover{
+            transform:translateY(-5px);
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container-fluid">
+
+    <!-- Navbar -->
+    {% include "navbar.html" %}
+
+
+    <!-- About Section -->
+    <div class="row mt-4 mb-5">
+
+        <div class="col-sm-10 mx-auto">
+
+            <div class="about-card">
+
+                <h1 class="text-center text-primary mb-4">
+                    About Online Shopping System
+                </h1>
+
+                <p class="fs-5 text-muted">
+                    Online Shopping System is a modern e-commerce web application developed using
+                    <b>Python Django Framework</b>. The platform allows users to browse products,
+                    create accounts, add items to cart, and place orders securely online.
+                </p>
+
+                <p class="fs-5 text-muted">
+                    This project was developed to provide a fast, secure, and user-friendly
+                    shopping experience. The system contains modules like product management,
+                    authentication, shopping cart, order processing, and responsive user interface.
+                </p>
+
+                <div class="row mt-5">
+
+                    <div class="col-md-4 mb-3">
+
+                        <div class="card bg-warning text-dark shadow tech-card p-4 text-center">
+
+                            <h3>Frontend</h3>
+
+                            <p class="mt-2">
+                                HTML, CSS, Bootstrap, JavaScript
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-4 mb-3">
+
+                        <div class="card bg-info text-white shadow tech-card p-4 text-center">
+
+                            <h3>Backend</h3>
+
+                            <p class="mt-2">
+                                Python Django Framework
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-4 mb-3">
+
+                        <div class="card bg-success text-white shadow tech-card p-4 text-center">
+
+                            <h3>Database</h3>
+
+                            <p class="mt-2">
+                                SQLite Database
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="text-center mt-5">
+
+                    <h3>
+                        Developed By
+                    </h3>
+
+                    <h2 class="text-primary fw-bold">
+                        Harshit Raj
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+    {% include 'footer.html' %}
+
+</div>
+
+</body>
+</html>
